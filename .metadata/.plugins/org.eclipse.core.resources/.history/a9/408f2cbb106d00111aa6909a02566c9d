@@ -1,0 +1,5 @@
+package com.nicolas.crudproductos.controller;
+
+public class ControllerProductos {
+
+}

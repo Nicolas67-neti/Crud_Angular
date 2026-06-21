@@ -1,0 +1,5 @@
+package com.nicolas.crudproductos.servicio;
+
+public interface IProductoServicio {
+
+}
