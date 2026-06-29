@@ -11,29 +11,22 @@ import lombok.Setter;
 @Entity
 @Setter
 @Getter
-@Table(name="tbl_productos")
+@Table(name = "tbl_productos")
 public class ClassProducto {
 
-	
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private int idProducto;
-	private  String nombre;
+	private Integer idProducto;
+	private String nombre;
 	private String descripcion;
-	private double precio;
-	private int stock;
-	
-	
-	
+	private Double precio;
+	private Integer stock;
 
 	public ClassProducto() {
 		super();
 	}
 
-
-
-
-	public ClassProducto(int idProducto, String nombre, String descripcion, double precio, int stock) {
+	public ClassProducto(Integer idProducto, String nombre, String descripcion, Double precio, Integer stock) {
 		super();
 		this.idProducto = idProducto;
 		this.nombre = nombre;
@@ -41,11 +34,4 @@ public class ClassProducto {
 		this.precio = precio;
 		this.stock = stock;
 	}
-
-
-
-	
-	
-	
-	  
 }
