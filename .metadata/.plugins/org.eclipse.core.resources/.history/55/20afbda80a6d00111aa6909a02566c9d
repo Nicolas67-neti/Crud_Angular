@@ -1,6 +1,0 @@
-package com.nicolas.crudproductos.repositorio;
-import com.nicolas.crudproductos.modelo.ClassProducto;
-
-public class IProductoRepositorio {
-   
-}
